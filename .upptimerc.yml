@@ -5,24 +5,33 @@ repo: statuspage # The name of this repository
 sites:
   - name: Application
     url: https://app.rookoo.ai/api
+    icon: https://raw.githubusercontent.com/rookoo-ai/statuspage/master/assets/favicon-32.png
   - name: API
     url: https://app.rookoo.ai/api
+    icon: https://raw.githubusercontent.com/rookoo-ai/statuspage/master/assets/favicon-32.png
   - name: Corporate Website
     url: https://rookoo.ai/
+    icon: https://raw.githubusercontent.com/rookoo-ai/statuspage/master/assets/favicon-32.png
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
   cname: status.rookoo.ai
-  # baseUrl: /your-repo-name
-  logoUrl: https://www.rookoo.ai/logo.png
-  name: ""
-  introTitle: "Status Page"
-  introMessage: "This page provides real-time updates on the status of Rookoo.ai services. Check here for information on incidents, scheduled maintenance, and overall system performance."
+  name: Rookoo
+  logoUrl: https://raw.githubusercontent.com/rookoo-ai/statuspage/master/assets/logo-horizontal-purple.svg
+  favicon: https://raw.githubusercontent.com/rookoo-ai/statuspage/master/assets/favicon-32.png
+  faviconSvg: https://raw.githubusercontent.com/rookoo-ai/statuspage/master/assets/logotype-purple.svg
+  themeUrl: https://raw.githubusercontent.com/rookoo-ai/statuspage/master/assets/rookoo-theme.css
+  introTitle: Rookoo status
+  introMessage: Live status for Rookoo services. Incidents and maintenance windows are posted here.
   navbar:
     - title: Status
       href: /
+    - title: Rookoo
+      href: https://rookoo.ai/
     - title: GitHub
       href: https://github.com/rookoo-ai/
+
+i18n:
+  allSystemsOperational: All systems are operational
+  footer: Rookoo status. Powered by [Upptime](https://upptime.js.org)
 # Upptime also supports notifications, assigning issues, and more
 # See https://upptime.js.org/docs/configuration
